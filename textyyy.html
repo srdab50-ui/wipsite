@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موقعي الشخصي</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #1e293b;
+      max-width: 480px;
+      width: 100%;
+      padding: 36px 28px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      border: 1px solid #334155;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+    p {
+      color: #cbd5e1;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      font-size: 16px;
+    }
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 16px;
+      transition: 0.2s;
+    }
+    .btn:hover {
+      background: #7dd3fc;
+      transform: translateY(-2px);
+    }
+    #msg {
+      margin-top: 18px;
+      font-size: 14px;
+      color: #4ade80;
+      min-height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>أهلاً بيك في موقعي!</h1>
+    <p>هذه صفحتي الشخصية الأولى على الإنترنت. أكدر أعدّل هذا النص وأضيف روابطي أو أعمالي هنا بكل سهولة.</p>
+    <button class="btn" onclick="sayHello()">اضغط هنا</button>
+    <div id="msg"></div>
+  </div>
+
+  <script>
+    function sayHello() {
+      document.getElementById("msg").innerText = "عاشت إيدك! الموقع شغّال 100% 🎉";
+    }
+  </script>
+</body>
+</html>
